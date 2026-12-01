@@ -77,7 +77,7 @@ Hands-on technical projects involving computer troubleshooting, network configur
 ### 🤝 Let's Connect
 
 - 📧 Email: sammyomil046@gmail.com / marilixys@gmail.com
-- 💼 LinkedIn: linkedin.com/in/sammy-omil-a12731293
+- 💼 LinkedIn: www.linkedin.com/in/sammy-omil-a12731293
 - 🌐 GitHub: https://github.com/SammyOtieno
 
 ---
